@@ -1,0 +1,83 @@
+# ==============================================================================
+# Requirements for VOSK ASR Manager Pro and Advanced Extensions
+# ==============================================================================
+#
+# To install all the required packages, run the following command in your terminal:
+# pip install -r requirements.txt
+#
+# Note: The 'torch' package has special installation requirements depending on
+# whether you have a CUDA-enabled GPU. See the AI & NLP section below for details.
+#
+
+# -- Core Application Framework --
+PyQt5>=5.15.0      # The main GUI framework for the application.
+requests>=2.25.0   # Used for downloading VOSK models from the internet.
+
+# -- Speech Recognition Engine --
+vosk>=0.3.45       # The core VOSK speech recognition library.
+
+# -- Audio Input/Output --
+pyaudio>=0.2.11    # Required for capturing live audio from the microphone.
+                   # Note: On some systems (especially Windows), you may need to
+                   # install this from a pre-compiled wheel if pip fails.
+
+# -- System Automation & User Input Simulation --
+pynput>=1.7.0      # Used for the "Outsource" feature and system-level voice commands
+                   # (e.g., simulating key presses like Ctrl+S, Alt+Tab).
+
+# ==============================================================================
+# Optional Dependencies for Advanced Extensions (from vosk_extensions.py)
+# ==============================================================================
+#
+# These packages are only required if you intend to use the advanced features
+# in the "Extensions" tab. The application will run without them, but the
+# corresponding features will be disabled.
+#
+
+# -- AI & NLP Extensions (Hugging Face, etc.) --
+
+# Transformers library by Hugging Face for AI models.
+transformers>=4.20.0
+
+# PyTorch is the backend for the Transformers library.
+# The line below is for a CPU-only installation.
+# For GPU support (recommended for AI features), comment out the line below
+# and visit https://pytorch.org/get-started/locally/ to find the correct
+# installation command for your system and CUDA version.
+torch>=1.12.0
+
+# NLTK and TextBlob for additional NLP tasks and fallbacks.
+nltk>=3.7
+textblob>=0.17.0
+
+# Library for the Live Translation feature.
+# Using a specific release candidate as it is often more stable than the latest.
+googletrans==4.0.0-rc1
+
+# -- Numerical and Scientific Computing Extensions --
+
+# NumPy is used for efficient audio data manipulation.
+numpy>=1.21.0
+
+# SciPy is used for advanced audio processing (noise reduction) and statistics.
+scipy>=1.8.0
+
+# -- Clipboard Management --
+# Used by SystemAutomation for copy/paste commands.
+pyperclip>=1.8.0
+
+#PyQt5
+#vosk
+#PyAudio
+#requests
+#numpy
+#pynput
+#scipy
+#transformers
+#torch
+#keyboard
+#pyperclip
+#googletrans
+#nltk
+#textblob
+#psutil

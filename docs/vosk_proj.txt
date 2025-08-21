@@ -1,0 +1,12 @@
+.
+├── requirements.txt
+├── Screenshot_2025-08-20_12-56-53.jpg
+├── Screenshot_2025-08-20_13-16-15.jpg
+├── vosk_asr_v1.4.py
+├── vosk_asr_v1.4.py_b
+├── vosk-extensions.html
+├── vosk-extensions.md
+├── vosk-extensions.py
+└── vosk_proj.txt
+
+1 directory, 9 files
