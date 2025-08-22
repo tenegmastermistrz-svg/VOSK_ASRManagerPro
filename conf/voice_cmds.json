@@ -1,0 +1,76 @@
+{
+  "commands": [
+    {
+      "trigger": "open the calculator",
+      "description": "Opens the system's calculator application.",
+      "action": {
+        "type": "LAUNCH_APP",
+        "params": { "app_name": "calculator" }
+      }
+    },
+    {
+      "trigger": "open text editor",
+      "description": "Opens a basic text editor.",
+      "action": {
+        "type": "LAUNCH_APP",
+        "params": { "app_name": "notepad" }
+      }
+    },
+    {
+      "trigger": "save this file",
+      "description": "Simulates the 'save' keyboard shortcut.",
+      "action": {
+        "type": "KEY_COMBO",
+        "params": { "keys": ["ctrl", "s"] }
+      }
+    },
+    {
+      "trigger": "copy that",
+      "description": "Simulates the 'copy' keyboard shortcut.",
+      "action": {
+        "type": "KEY_COMBO",
+        "params": { "keys": ["ctrl", "c"] }
+      }
+    },
+    {
+      "trigger": "press enter key",
+      "description": "Simulates a single press of the Enter key.",
+      "action": {
+        "type": "KEY_PRESS",
+        "params": { "key": "enter" }
+      }
+    },
+    {
+      "trigger": "type my name",
+      "description": "Types a predefined string of text.",
+      "action": {
+        "type": "TYPE_TEXT",
+        "params": { "text": "Jules the AI Engineer" }
+      }
+    },
+    {
+      "trigger": "run hello script",
+      "description": "Runs a safe, pre-approved shell script.",
+      "action": {
+        "type": "EXECUTE_SHELL",
+        "params": { "script_name": "hello.sh" }
+      }
+    },
+    {
+      "trigger": "translate to german",
+      "description": "Changes the target language for translation.",
+      "action": {
+        "type": "SET_TRANSLATION_LANG",
+        "params": { "lang_code": "de" }
+      }
+    },
+    {
+      "trigger": "disable commands",
+      "description": "Deactivates the voice command engine.",
+      "action": {
+        "type": "SET_COMMANDS_ACTIVE",
+        "params": { "active": false }
+      }
+    }
+  ]
+}

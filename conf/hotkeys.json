@@ -1,0 +1,45 @@
+{
+  "Start / Stop Live Recognition": {
+    "type": "single",
+    "combo": ["ctrl", "alt", "r"],
+    "caps_modifier": false,
+    "description": "Toggles the live microphone recognition on or off."
+  },
+  "Toggle \"Outsource to Cursor\"": {
+    "type": "single",
+    "combo": ["ctrl", "alt", "o"],
+    "caps_modifier": false,
+    "description": "Toggles the feature to type into other applications."
+  },
+  "Toggle Voice Commands": {
+    "type": "single",
+    "combo": ["ctrl", "alt", "c"],
+    "caps_modifier": false,
+    "description": "Enables or disables the voice command engine."
+  },
+  "Show / Hide Window": {
+    "type": "chain",
+    "combo": [["ctrl", "alt", "k"], ["h"]],
+    "caps_modifier": false,
+    "description": "An example of a chained hotkey to show or hide the window."
+  },
+  "Emergency Mute": {
+    "type": "multipress",
+    "combo": ["shift"],
+    "count": 3,
+    "caps_modifier": false,
+    "description": "An example of a multi-press hotkey (e.g., triple-tap Shift)."
+  },
+  "Transcribe Audio File": {
+    "type": "single",
+    "combo": null,
+    "caps_modifier": false,
+    "description": "Opens the file dialog to select an audio file."
+  },
+  "Clear Transcript": {
+    "type": "single",
+    "combo": null,
+    "caps_modifier": false,
+    "description": "Clears the text from the transcription display."
+  }
+}
